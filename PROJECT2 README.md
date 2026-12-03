@@ -40,7 +40,7 @@ Python 3, pandas, NumPy, matplotlib, seaborn, scikit-learn, Jupyter Notebook
 
 ## Installation
 
-    git clone <your-repo-url>
+    git clone <https://github.com/subhipundir/Projects>
     cd spotify-genre-segmentation
     pip install -r requirements.txt
 
